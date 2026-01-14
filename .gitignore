@@ -1,0 +1,7 @@
+.env
+attendance.db
+attendance.db-wal
+attendance.db-shm
+Attendance Tracker/
+__pycache__/
+*.log
